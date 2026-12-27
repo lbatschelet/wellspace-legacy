@@ -3,7 +3,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 ENV_FILE="${ROOT}/infomaniak-deploy.env"
-REPO="${GITHUB_REPOSITORY:-lbatschelet/wellspace}"
+REPO="${GITHUB_REPOSITORY:-lbatschelet/wellspace-legacy}"
 
 if [[ ! -f "$ENV_FILE" ]]; then
   echo "Missing ${ENV_FILE} — copy from infomaniak-deploy.env.example" >&2

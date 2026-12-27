@@ -28,7 +28,7 @@ ausgeliefert. Die gemeinsamen Schritte stehen in
 | | |
 |---|---|
 | Domain | [wohlopti.ch](https://wohlopti.ch) |
-| GitHub-Repo | `lbatschelet/wellspace` |
+| GitHub-Repo | `lbatschelet/wellspace-legacy` |
 | Workflow | [.github/workflows/deploy-wohlopti-infomaniak.yml](.github/workflows/deploy-wohlopti-infomaniak.yml) |
 | Trigger | nur von Hand (**workflow_dispatch**) |
 | Ziel auf dem Server | `sites/wohlopti.ch/` (relativ zum SSH-Login, ≈ `~/sites/wohlopti.ch/`) |
@@ -74,7 +74,7 @@ Der Zielpfad ergibt sich im Workflow aus der Domain (`sites/<domain>/`, relativ 
 ssh-keygen -t ed25519 -f ~/.ssh/wohlopti_infomaniak -N ""
 # Public key auf dem Server in ~/.ssh/authorized_keys (chmod 600)
 # Infomaniak: https://www.infomaniak.com/en/support/faq/2054/connect-with-ssh-key
-gh secret set SSH_PRIVATE_KEY -R lbatschelet/wellspace < ~/.ssh/wohlopti_infomaniak
+gh secret set SSH_PRIVATE_KEY -R lbatschelet/wellspace-legacy < ~/.ssh/wohlopti_infomaniak
 ```
 
 #### Fehler «Permission denied» beim rsync
