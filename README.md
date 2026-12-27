@@ -1,15 +1,22 @@
 ![](logo_header.svg)
 
-**Wellspace** is an open platform for participatory **spatial wellbeing** mapping: visitors place pins on interactive 3D campus models and answer configurable questionnaires.
+> [!IMPORTANT]
+> **This is the first version of Wellspace. It is finished and no longer developed.**
+> Wellspace is being rebuilt from scratch as a platform on which people can set up their own projects.
+> The new code is at **[lbatschelet/wellspace-platform](https://github.com/lbatschelet/wellspace-platform)**.
+>
+> This repository was called `lbatschelet/wellspace` until December 2026. It is kept because
+> [feelvonroll.ch](https://feelvonroll.ch) and [wohlopti.ch](https://wohlopti.ch) run on exactly this code,
+> so that anyone can look up how their answers were collected.
+
+This first version of **Wellspace** is a web application for participatory **spatial wellbeing** mapping: visitors place pins on interactive 3D campus models and answer configurable questionnaires.
 
 This **monorepo** hosts the shared viewer (`apps/viewer`), admin (`apps/admin`), and PHP API (`services/api`), plus **`brands/`** for site-specific deployments. **End users still only see product brands**, for example:
 
 - **wohlOpti** and **feelvonRoll** deployments (themes, domains, wording, models, Plausible keys, …)
-- Additional projects can ship as further brand folders without renaming the codebase
+- Each further project would be another brand folder; new projects belong on the new platform
 
 The **feelvonRoll** strand is developed as part of [**RealTransform**](https://sustainability.uzh.ch/de/forschung-lehre/forschung/realtransform.html) at [PHBern](https://www.phbern.ch): an interactive wellbeing installation on the [vonRoll campus](https://www.phbern.ch/ueber-die-phbern/standorte/vonroll).
-
-> **GitHub:** Canonical source: **https://github.com/lbatschelet/wellspace** (this monorepo). The previous `feelvonroll` repository can be archived once deploys run from here.
 
 ## Architecture
 
@@ -46,8 +53,8 @@ The **viewer** loads a tenant-specific theme from `brands/<brand>/` and talks to
 ## Getting Started
 
 ```bash
-git clone https://github.com/lbatschelet/wellspace.git wellspace
-cd wellspace
+git clone https://github.com/lbatschelet/wellspace-legacy.git
+cd wellspace-legacy
 pnpm install
 ```
 
@@ -109,6 +116,8 @@ Rules for code and study data are in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Deployment
 
+While this repository is archived, GitHub runs no workflows here, so nothing can be deployed. The live sites keep running. For a fix, unarchive it first.
+
 Deploys are started by hand; merging to `main` does not change a live site.
 
 - **wohlopti.ch** → Infomaniak ([`DEPLOY.md`](DEPLOY.md), `deploy-wohlopti-infomaniak.yml`).
@@ -134,7 +143,7 @@ Requires `composer install` in `services/api` where PHPMailer is used. Defaults 
 ## Project structure
 
 ```
-wellspace/
+wellspace-legacy/
   apps/
     viewer/           Vite + Three.js public app
     admin/            Vite + vanilla JS admin UI

@@ -36,7 +36,7 @@ return (function () {
         }
     }
 
-    /* github_repo defaults to the historic slug until GitHub rename; override via env GITHUB_REPO. */
+    /* Issues can only be created under the current name: GitHub answers a POST to the old one with a redirect, which is not followed. Override via env GITHUB_REPO. */
     $defaults = [
         'db_host' => 'localhost',
         'db_name' => '',
@@ -45,7 +45,7 @@ return (function () {
         'admin_token' => '',
         'jwt_secret' => '',
         'github_token' => '',
-        'github_repo' => 'lbatschelet/wellspace',
+        'github_repo' => 'lbatschelet/wellspace-legacy',
         'github_assignees' => '',
         'api_debug' => false,
     ];
