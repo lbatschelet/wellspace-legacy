@@ -7,7 +7,8 @@
 >
 > This repository was called `lbatschelet/wellspace` until December 2026. It is kept because
 > [feelvonroll.ch](https://feelvonroll.ch) and [wohlopti.ch](https://wohlopti.ch) run on exactly this code,
-> so that anyone can look up how their answers were collected.
+> so that anyone can look up how their answers were collected. The feedback forms of both sites
+> create their issues here, so do not archive it while they are online.
 
 This first version of **Wellspace** is a web application for participatory **spatial wellbeing** mapping: visitors place pins on interactive 3D campus models and answer configurable questionnaires.
 
@@ -115,8 +116,6 @@ cd services/api && composer test
 Rules for code and study data are in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Deployment
-
-While this repository is archived, GitHub runs no workflows here, so nothing can be deployed. The live sites keep running. For a fix, unarchive it first.
 
 Deploys are started by hand; merging to `main` does not change a live site.
 
