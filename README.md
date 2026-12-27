@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **This is the first version of Wellspace. It is finished and no longer developed.**
 > Wellspace is being rebuilt from scratch as a platform on which people can set up their own projects.
-> The new code is at **[lbatschelet/wellspace-platform](https://github.com/lbatschelet/wellspace-platform)**.
+> Its code lives in a separate repository, which will be linked here once it has its final name.
 >
 > This repository was called `lbatschelet/wellspace` until December 2026. It is kept because
 > [feelvonroll.ch](https://feelvonroll.ch) and [wohlopti.ch](https://wohlopti.ch) run on exactly this code,
